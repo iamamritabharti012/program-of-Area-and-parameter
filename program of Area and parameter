@@ -1,0 +1,14 @@
+#include<stdio.h>
+int main()
+{
+	int L,b,area,peramiter;
+	printf("enter the L of the rectangle:");
+	scanf("%d",& L);
+	printf("enter the b of the rectangle:");
+	scanf("%d",& b);
+	area=L*b;
+	peramiter=2*(L+b);
+	printf("the area of the rectangle is=%d\n:",area);
+	printf("the peramiter of the triangle is=%d\n:",peramiter);
+	return 0;
+}
